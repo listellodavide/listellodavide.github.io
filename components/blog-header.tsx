@@ -26,7 +26,7 @@ export function BlogHeader() {
           </div>
           <div className="flex flex-col">
             <span className="text-xl font-bold tracking-tight text-foreground leading-none">
-              Davide Listello<span className="text-primary font-mono text-sm">&emsp;adiwave.io</span>
+              Davide Listello<span className="text-primary font-mono text-xs">&emsp;personal blog</span>
             </span>
             <span className="mt-1 text-[10px] italic text-muted-foreground leading-tight hidden sm:block">
               Best practice in software programming and critical thinking, always try to build something you didn't think you could!

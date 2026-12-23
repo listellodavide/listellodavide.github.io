@@ -30,14 +30,24 @@ export function BlogFooter() {
         <div className="mx-auto max-w-7xl px-6 py-10">
           <div className="grid gap-8 md:grid-cols-3">
             <div>
-              <Link href="/" className="flex items-center gap-2.5">
-                <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary">
-                  <span className="text-sm font-bold text-primary-foreground">DL</span>
-                </div>
-                <span className="text-xl font-bold tracking-tight text-foreground">
-                  Davide Listello<span className="text-primary">&emsp;adiwave.io</span>
-                </span>
-              </Link>
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+                <Link href="/" className="flex items-center gap-2.5">
+                  <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary">
+                    <span className="text-sm font-bold text-primary-foreground">DL</span>
+                  </div>
+                  <span className="text-xl font-bold tracking-tight text-foreground">
+                    Davide Listello
+                  </span>
+                </Link>
+                <a
+                  href="https://reversecurity.org/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xl font-bold tracking-tight text-primary transition-colors hover:text-primary/80"
+                >
+                  reversecurity.org
+                </a>
+              </div>
               <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">
                 Insights on software development, architecture, and engineering best practices from a senior solution architect.
               </p>
@@ -95,7 +105,16 @@ export function BlogFooter() {
           </div>
 
           <div className="mt-10 border-t border-border pt-6 text-center text-xs text-muted-foreground">
-            {`\u00A9 ${new Date().getFullYear()} Davide Listello, adiwave.io - All rights reserved. Personal blog, cv/resume, and portfolio. Built with React and deployed as GitHub Pages.`}
+            {`\u00A9 ${new Date().getFullYear()} Davide Listello, `}
+            <a
+              href="https://reversecurity.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition-colors hover:text-primary"
+            >
+              reversecurity.org
+            </a>
+            {` - All rights reserved. Personal blog, cv/resume, and portfolio. Built with React and deployed as GitHub Pages.`}
           </div>
         </div>
       </div>
