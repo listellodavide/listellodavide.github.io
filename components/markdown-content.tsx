@@ -115,6 +115,27 @@ export function MarkdownContent({ content }: MarkdownContentProps) {
       continue
     }
 
+    // Images: a line containing only ![alt](src)
+    const image = line.match(/^!\[(.*?)\]\((\S+?)\)\s*$/)
+    if (image) {
+      const [, alt, src] = image
+      elements.push(
+        <figure key={key++} className="my-8">
+          <a href={src} target="_blank" rel="noopener noreferrer">
+            <img
+              src={src}
+              alt={alt}
+              loading="lazy"
+              className="h-auto w-full rounded-xl bg-white ring-1 ring-border"
+            />
+          </a>
+          <figcaption className="mt-3 text-center text-xs text-muted-foreground">{alt}</figcaption>
+        </figure>
+      )
+      i++
+      continue
+    }
+
     // Headings
     if (line.startsWith("## ")) {
       elements.push(
